@@ -55,3 +55,6 @@ Momentum = 0.5:
 * Final Test CE 3.251
 
 Momentum = 0.9:
+* Final Training CE 2.714
+* Final Validation CE 2.711
+* Final Test CE 2.721
