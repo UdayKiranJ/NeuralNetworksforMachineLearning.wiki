@@ -58,3 +58,10 @@ Momentum = 0.9:
 * Final Training CE 2.714
 * Final Validation CE 2.711
 * Final Test CE 2.721
+
+### Q10, Q11, & Q12
+Use default values for all parameters
+* Final Training CE 2.535
+* Final Validation CE 2.609
+* Final Test CE 2.620
+
